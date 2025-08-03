@@ -1,0 +1,85 @@
+const rawData = [
+    {
+      id: "220101001",
+      name: "Anushka Gupta",
+      roll: "220101001",
+      linkedin: "https://linkedin.com/in/anushka",
+      mentor: "220101004",
+      batch: "2025",
+    },
+    {
+      id: "220101002",
+      name: "Rohan Singh",
+      roll: "220101002",
+      linkedin: "https://linkedin.com/in/rohan",
+      mentor: "220101004",
+      batch: "2025",
+    },
+    {
+      id: "220101003",
+      name: "Meera Verma",
+      roll: "220101003",
+      linkedin: "https://linkedin.com/in/meera",
+      mentor: "220101005",
+      batch: "2025",
+    },
+    {
+      id: "220101004",
+      name: "Aradhya Jain",
+      roll: "220101004",
+      linkedin: "https://linkedin.com/in/aradhya",
+      mentor: "220101006",
+      batch: "2024",
+    },
+    {
+      id: "220101005",
+      name: "Ishaan Kapoor",
+      roll: "220101005",
+      linkedin: "https://linkedin.com/in/ishaan",
+      mentor: "220101006",
+      batch: "2024",
+    },
+    {
+      id: "220101006",
+      name: "Kriti Sharma",
+      roll: "220101006",
+      linkedin: "https://linkedin.com/in/kriti",
+      mentor: "220101009",
+      batch: "2023",
+    },
+    {
+      id: "220101007",
+      name: "Yash Joshi",
+      roll: "220101007",
+      linkedin: "https://linkedin.com/in/yash",
+      mentor: "220101005",
+      batch: "2025",
+    },
+    {
+      id: "220101008",
+      name: "Simran Kaur",
+      roll: "220101008",
+      linkedin: "https://linkedin.com/in/simran",
+      mentor: "220101004",
+      batch: "2025",
+    },
+    {
+      id: "220101009",
+      name: "Devansh Mittal",
+      roll: "220101009",
+      linkedin: "https://linkedin.com/in/devansh",
+      mentor: null,
+      batch: "2022", // root-level
+    },
+    {
+      id: "220101010",
+      name: "Priya Desai",
+      roll: "220101010",
+      linkedin: "https://linkedin.com/in/priya",
+      mentor: "220101006",
+      batch: "2025",
+    },
+  ];
+  
+  export default rawData;
+  
